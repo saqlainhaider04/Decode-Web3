@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">
+        <div class="logo-icon">D</div>
+        <div>
+            <h2>DecodeLabs</h2>
+            <span>Analytics Platform</span>
+        </div>
+    </div>
+
+    <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Reports</a>
+        <a href="#">Analytics</a>
+        <a href="#">Settings</a>
+    </nav>
+
+    <button class="theme-btn" onclick="toggleTheme()">
+        🌙 Dark Mode
+    </button>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Advanced Analytics Dashboard</h1>
+        <p>Real-time system monitoring & performance insights</p>
+        <button class="btn">Explore Dashboard</button>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="stat">Users<b>1250</b></div>
+    <div class="stat">Sessions<b>4890</b></div>
+    <div class="stat">Growth<b>78%</b></div>
+    <div class="stat">Errors<b>2%</b></div>
+</section>
+
+<div class="container">
+    <div>
+        <div class="card">
+            <h3>System Control</h3>
+            <p id="status">
+                Status: <span class="badge idle">Idle</span>
+            </p>
+            <button class="btn" onclick="toggleSystem()" id="sysBtn">
+                Activate System
+            </button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200" alt="Analytics" class="dashboard-img">
+            <h3>Dashboard Preview</h3>
+            <p class="muted">Live analytics and performance monitoring.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Activity Log</h3>
+        <div id="log"></div>
+    </div>
+</div>
+
+<footer>
+    © 2026 DecodeLabs Dashboard
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
